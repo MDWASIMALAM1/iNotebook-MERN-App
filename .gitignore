@@ -1,0 +1,34 @@
+# Node modules
+node_modules/
+Client/node_modules/
+Server/node_modules/
+
+# Vite / build outputs
+dist/
+build/
+.vite/
+
+# Local environment files
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/config
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+
+# Misc
+*.pem
+*.key
