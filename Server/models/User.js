@@ -21,5 +21,5 @@ const UserSchema=new Schema({
     }
 });
 const User = mongoose.model('user',UserSchema);
-User.createIndexes(); // Ensure indexes are created for the User model
+ // Ensure indexes are created for the User model
 module.exports=User;
